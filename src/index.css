@@ -1,0 +1,26 @@
+@import "tailwindcss";
+@import url('https://cdn.jsdelivr.net/gh/neodgm/neodgm-webfont@latest/neodgm/style.css');
+
+@theme {
+  --font-pixel: "NeoDunggeunmo", "Press Start 2P", monospace;
+  --color-retro-bg: #1a1a2e;
+  --color-retro-primary: #f9a826;
+  --color-retro-secondary: #00d2ff;
+  --color-retro-text: #ffffff;
+  --color-retro-stair: #4a4e69;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-pixel);
+  background-color: var(--color-retro-bg);
+  color: var(--color-retro-text);
+  overflow: hidden; /* Prevent default scrolling, camera handles it */
+  touch-action: none; /* Prevent zooming/scrolling on mobile */
+}
+
+/* Custom Utilities for pixel art rendering */
+.pixelated {
+  image-rendering: pixelated;
+}
